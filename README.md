@@ -1,0 +1,1 @@
+An agentic AI that finds tech CEOs/HR/data leaders, sends LinkedIn connection requests, waits for acceptance, crafts personalized messages, and asks for my approval before sending—saving freelancers 5–10 hours/week on lead generation.
