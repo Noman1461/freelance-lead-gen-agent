@@ -1,2 +1,13 @@
                                         === FREELANCE LEAD-GEN AGENT RUN ===
 
+Lead 1: Sarah Chen — NeoAnalytics
+Hi Sarah, excited to connect with NeoAnalytics' Head of Data. 
+ 
+Looking forward to exploring how my data engineering skills can support your team's growth, especially with the new data roles opening up this quarter.
+--------------------------------------------------------------------------------
+
+Lead 2: Michael Torres — HealthFlow AI
+Hi Michael, excited to connect with a fellow innovator in AI. I'm a data engineer with a strong background in Python, SQL, and building AI agents - would love to explore how my skills align with HealthFlow AI's growth plans, especially with the recent Series B funding and expansion of the engineering team. 
+
+Follow-up: Congrats on the $25M Series B funding! I'd love to learn more about HealthFlow AI's vision for leveraging LLMs in medical notes and discuss potential collaboration opportunities, whether freelance or full-time, that could support your team's growth.
+--------------------------------------------------------------------------------
