@@ -1,2 +1,46 @@
                                         === FREELANCE LEAD-GEN AGENT RUN ===
 
+
+Lead 1: Talent Acquisition — Recruitment Manager @ Afiniti
+Based on the provided information, it seems there was a mix-up in the data. The recent developments mentioned are for Stripe, not Afiniti. However, I'll focus on the information available for Afiniti to craft a connection note and follow-up message.
+
+Connection Note (max 300 characters):
+"Hi, I'm [Your Name], a seasoned data engineer with expertise in Python, SQL, and cloud platforms. I'm impressed by Afiniti's innovative use of AI to enhance customer experiences. I'd love to explore potential opportunities and learn more about your work."
+
+Follow-up Message:
+"Hi [Recruitment Manager's Name], I hope you're doing well. I wanted to follow up on my connection request and express my interest in Afiniti's mission to revolutionize customer experiences through AI. With my background in data engineering and proficiency in Python, I believe I could make a valuable contribution to your team. I noticed that Afiniti is currently hiring for AI/ML Engineers and Data Scientists, and I'd be excited to discuss how my skills align with these roles. Could we schedule a time to talk more about your hiring needs and how I can help drive business outcomes at Afiniti?"
+--------------------------------------------------------------------------------
+
+Lead 2: HR Department — Human Resources @ Afiniti
+Based on the information about Afiniti, here are the LinkedIn connection note and follow-up message:
+
+Connection Note:
+"Hi HR Department at Afiniti, I'm a seasoned data engineer with expertise in Python, SQL, and cloud platforms. I'd love to explore how my skills can support Afiniti's innovative AI-driven solutions."
+
+Follow-up Message:
+"Hi again, I've been impressed by Afiniti's recent growth and advancements in AI-powered customer experiences. With my background in Python, SQL, and cloud platforms, I believe I could make a valuable contribution to your team. I noticed Afiniti is actively hiring for AI/ML Engineers and Data Scientists - I'd be excited to discuss how my skills align with these roles and explore potential opportunities."
+--------------------------------------------------------------------------------
+
+Lead 3: Talent Acquisition — Recruitment Manager @ Notion
+Hi, I'm [Your Name], a seasoned data engineer with expertise in Python, SQL, and cloud platforms. I came across your profile and was impressed with the work Notion is doing, especially with the recent launch of Notion AI and real-time collaboration enhancements. I'd love to connect and explore potential opportunities.
+
+Follow-up message:
+Hi, thanks for connecting! I've been following Notion's growth and innovations, such as the expansion of your templates marketplace and the release of the Notion Calendar standalone app. With my background in data engineering and experience with cloud platforms, I think I could make a valuable contribution to your team. I'm excited about the prospect of collaborating with a company that's pushing the boundaries of productivity and collaboration tools. Would you be open to a brief call to discuss how my skills might align with Notion's hiring needs, particularly in the engineering team?
+--------------------------------------------------------------------------------
+
+Lead 4: HR Department — Human Resources @ Notion
+Here are the connection note and follow-up message:
+
+Connection Note:
+"Hi, as a data engineer with expertise in Python, SQL, and cloud platforms, I'm excited about Notion's innovative approach to workspace collaboration and would love to explore potential opportunities."
+
+Follow-up Message:
+"Hi again, I've been impressed by Notion's recent developments, such as the launch of Notion AI and real-time collaboration enhancements. With my background in data engineering and proficiency in Python, SQL, and cloud platforms, I believe I could make a valuable contribution to Notion's growing engineering team. I'd love to discuss how my skills align with your current hiring needs, particularly in areas like DevOps or AI/ML engineering."
+--------------------------------------------------------------------------------
+
+Lead 5: Talent Acquisition — Recruitment Manager @ Stripe
+As a seasoned data engineer with expertise in Python, SQL, and cloud platforms, I'd love to connect with you and explore potential collaboration opportunities. 
+
+Follow-up message: 
+Hi, thanks for connecting! I've been impressed by Stripe's recent developments, such as the launch of Stripe Capital and Radar 2.0. With my background in data engineering and experience with cloud platforms, I think I could make a valuable contribution to your team, especially given the current hiring needs for data engineers. Would you be open to a conversation about how my skills might align with Stripe's requirements?
+--------------------------------------------------------------------------------
